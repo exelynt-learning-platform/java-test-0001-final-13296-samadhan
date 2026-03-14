@@ -4,8 +4,7 @@ public class HollowDiamond {
     public static void main(String[] args) {
 
         int n = 5;
-
-        // Upper Part
+        
         for(int i=1;i<=n;i++)
         {
             for(int j=1;j<=n-i;j++)
@@ -24,7 +23,7 @@ public class HollowDiamond {
             System.out.println();
         }
 
-        // Lower Part
+        
         for(int i=n-1;i>=1;i--)
         {
             for(int j=1;j<=n-i;j++)
